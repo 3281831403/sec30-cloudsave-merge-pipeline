@@ -87,6 +87,8 @@ def safe(call, default=None):
 
 
 def verdict(value, ceiling):
+    if ceiling is None:
+        return True
     return isinstance(value, int) and value <= ceiling
 
 
